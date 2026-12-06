@@ -1,0 +1,8 @@
+{
+  "appId": "com.mustafacangezici.pixelnova",
+  "appName": "Pixel Nova Roguelite",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}

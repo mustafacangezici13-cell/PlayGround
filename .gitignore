@@ -15,4 +15,12 @@ screenshots/
 
 .opencode-web/
 
+# Capacitor and Android build outputs
+node_modules/
+www/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
 node_modules/
