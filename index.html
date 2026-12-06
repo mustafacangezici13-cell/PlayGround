@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Korner — AI Futbol Tahminleri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <button class="brand" aria-label="Ana sayfa"><span class="brand-mark">K</span><span>Korner</span></button>
+      <nav class="nav">
+        <button class="nav-item active" data-view="matches"><span class="nav-icon">◫</span><span>Maçlar</span></button>
+        <button class="nav-item" data-view="stats"><span class="nav-icon">⌁</span><span>İstatistikler</span></button>
+        <button class="nav-item" data-view="history"><span class="nav-icon">↺</span><span>Geçmiş</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-item" id="settingsBtn"><span class="nav-icon">⚙</span><span>Ayarlar</span></button>
+        <div class="profile"><div class="avatar">AK</div><div><strong>Akif Kaya</strong><small>AI Analist</small></div></div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">K</span><strong>Korner</strong></div>
+        <div class="balance"><span>Sanal Bakiye</span><strong id="balance">₺ 2.450,00</strong></div>
+        <button class="icon-btn" id="notificationBtn" aria-label="Bildirimler">●<span class="notice-dot"></span></button>
+      </header>
+
+      <div class="content">
+        <section class="hero-row">
+          <div>
+            <p class="eyebrow">PAZAR, 6 ARALIK</p>
+            <h1>AI Maç Merkezi</h1>
+          </div>
+          <button class="ai-status"><span class="pulse"></span>AI aktif</button>
+        </section>
+
+        <div class="filter-row">
+          <div class="tabs" id="leagueTabs">
+            <button class="tab active" data-league="all">Tümü</button>
+            <button class="tab" data-league="superlig">Süper Lig</button>
+            <button class="tab" data-league="premier">Premier Lig</button>
+            <button class="tab" data-league="laliga">La Liga</button>
+          </div>
+          <button class="filter-btn" id="filterBtn">≛ <span>Filtre</span></button>
+        </div>
+
+        <section class="match-grid" id="matchGrid"></section>
+
+        <section class="insight-panel">
+          <div class="insight-title"><span class="spark">✦</span><div><small>GÜNÜN ANALİZİ</small><strong>Yapay zeka öne çıkanları</strong></div></div>
+          <div class="insight-cards">
+            <article><div class="insight-icon green">↗</div><div><span>En güçlü sinyal</span><strong>Galatasaray — Üst 2.5</strong></article>
+            <article><div class="insight-icon orange">◉</div><div><span>Değer fırsatı</span><strong>Arsenal — Beraberlik yok</strong></article>
+            <article><div class="insight-icon blue">◆</div><div><span>Kör nokta</span><strong>Betis: Korner skoru</strong></article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <aside class="coupon">
+      <div class="coupon-head"><div><p>KUPONUM</p><strong id="selectionCount">0 seçim</strong></div><button id="clearCoupon">Temizle</button></div>
+      <div class="coupon-empty" id="couponEmpty"><div class="ticket-icon">▱</div><strong>Kuponun boş</strong><span>Maçlardan seçim yaparak başla</span></div>
+      <div class="coupon-list" id="couponList"></div>
+      <div class="coupon-bottom">
+        <div class="coupon-total"><span>Toplam oran</span><strong id="totalOdds">1.00</strong></div>
+        <label>Bahis tutarı <div class="amount-input"><span>₺</span><input id="betAmount" type="number" value="100" min="10" step="10"></div></label>
+        <div class="potential"><span>Olası kazanç</span><strong id="potentialWin">₺ 100,00</strong></div>
+        <button class="place-btn" id="placeBet" disabled>Kuponu onayla</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
